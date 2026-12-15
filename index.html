@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miguel Gomes - Portfólio Stranger Things</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Bangers&family=Creepster&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Background Atmosphere -->
+  <div class="upside-down-bg" id="upsideDownBg"></div>
+  <div class="particles-container" id="particlesContainer"></div>
+  <div class="christmas-lights" id="christmasLights"></div>
+
+  <!-- Audio for interactions -->
+  <audio id="hoverSound" src="https://assets.mixkit.co/sfx/preview/mixkit-arcade-game-jump-coin-216.mp3" preload="auto"></audio>
+  <audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-arcade-retro-game-over-213.mp3" preload="auto"></audio>
+  <audio id="ambientSound" src="https://assets.mixkit.co/sfx/preview/mixkit-mystery-ambience-300.mp3" preload="auto" loop></audio>
+
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <span class="logo-text">MIGUEL<span class="logo-accent">.DEV</span></span>
+        <div class="logo-glitch" data-text="MIGUEL.DEV"></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio" class="nav-link" data-text="INÍCIO">INÍCIO</a>
+        <a href="#sobre" class="nav-link" data-text="SOBRE">SOBRE</a>
+        <a href="#projetos" class="nav-link" data-text="PROJETOS">PROJETOS</a>
+        <a href="#contato" class="nav-link" data-text="CONTATO">CONTATO</a>
+        <div class="nav-actions">
+          <a href="https://github.com/miguelsgomess19" target="_blank" class="btn btn-stranger github-btn" id="githubBtn">
+            <span class="btn-text">GITHUB</span>
+            <span class="btn-glitch" data-text="GITHUB"></span>
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="navbar-border"></div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>BEM-VINDO AO MEU PORTFÓLIO</span>
+          <span class="badge-dot"></span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-line">OLÁ, SOU</span>
+          <span class="title-name glitch-text" data-text="MIGUEL GOMES">MIGUEL GOMES</span>
+          <span class="title-line">DESENVOLVEDOR</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Estudante de <span class="highlight">Desenvolvimento de Sistemas</span> |
+          Apaixonado por <span class="highlight">Stranger Things</span> |
+          Criador de soluções que <span class="highlight">funcionam de verdade</span>
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" data-target="4">0</span>
+            <span class="stat-label">PROJETOS</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-label">TECNOLOGIAS</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="1">0</span>
+            <span class="stat-label">PAIXÃO</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-stranger btn-primary" id="exploreBtn">
+            <span class="btn-text">EXPLORAR PROJETOS</span>
+            <span class="btn-glitch" data-text="EXPLORAR PROJETOS"></span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contato" class="btn btn-stranger btn-secondary" id="contactBtn">
+            <span class="btn-text">CONTATO</span>
+            <span class="btn-glitch" data-text="CONTATO"></span>
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/miguelsgomess19" target="_blank" class="social-btn github" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+            <span class="social-tooltip">GitHub</span>
+          </a>
+          <a href="https://linkedin.com/in/miguelsgomess19" target="_blank" class="social-btn linkedin" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+            <span class="social-tooltip">LinkedIn</span>
+          </a>
+          <a href="mailto:miguelsgomess13@gmail.com" class="social-btn email" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+            <span class="social-tooltip">Email</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-container">
+          <div class="profile-ring"></div>
+          <div class="profile-ring profile-ring-2"></div>
+          <div class="profile-ring profile-ring-3"></div>
+          <div class="profile-avatar">
+            <img src="images/miguel-profile.jpg" alt="Miguel Gomes" class="profile-photo" id="profilePhoto">
+            <div class="avatar-glitch"></div>
+          </div>
+          <div class="profile-status">
+            <span class="status-dot"></span>
+            <span>ONLINE E PROGRAMANDO</span>
+          </div>
+          <div class="profile-code">
+            <pre><code id="codeDisplay"></code></pre>
+          </div>
+        </div>
+
+        <div class="floating-elements">
+          <div class="float-element" data-speed="0.5"><i class="fas fa-code"></i></div>
+          <div class="float-element" data-speed="0.8"><i class="fas fa-terminal"></i></div>
+          <div class="float-element" data-speed="0.3"><i class="fas fa-database"></i></div>
+          <div class="float-element" data-speed="0.6"><i class="fas fa-bolt"></i></div>
+          <div class="float-element" data-speed="0.4"><i class="fas fa-gem"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span class="scroll-text">ROLE PARA BAIXO</span>
+      <div class="scroll-arrow">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="sobre" class="about-section reveal-section">
+      <div class="section-header">
+        <div class="section-divider">
+          <span></span>
+          <span class="divider-text">ARQUIVO PESSOAL</span>
+          <span></span>
+        </div>
+        <h2 class="section-title glitch-text" data-text="SOBRE MIM">SOBRE MIM</h2>
+        <p class="section-subtitle">Conhecendo quem está por trás do código...</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="text-glitch" data-text="EU SOU O MIGUEL E TENHO 16 ANOS GOSTO MUITO DE STRANGER THINGS COMO TODOS SABEM E GOSTO MUITO DE JOGOS E SÉRIES">Eu sou o Miguel e tenho 16 anos, gosto muito de Stranger Things, como todos sabem e gosto muito de jogos e séries.</div>
+
+          <p>Durante meus estudos em Desenvolvimento de Sistemas, venho criando projetos que vão desde sistemas simples até aplicações web mais complexas. Cada projeto me ensina algo novo e fortalece minhas habilidades em HTML, CSS, JavaScript e PHP.</p>
+
+          <div class="skills-container">
+            <h3 class="skills-title">HABILIDADES DESCOBERTAS</h3>
+            <div class="skills-grid" id="skillsGrid">
+              <!-- Skills will be populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-buttons">
+                <span class="btn-close"></span>
+                <span class="btn-minimize"></span>
+                <span class="btn-maximize"></span>
+              </div>
+              <div class="terminal-title">about_miguel.exe</div>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+              <div class="terminal-line">
+                <span class="prompt">C:\Users\Miguel&gt;</span>
+                <span class="command" data-text="whoami">whoami</span>
+              </div>
+              <div class="terminal-line output">Miguel Gomes - Desenvolvedor Systems Jr.</div>
+              <div class="terminal-line">
+                <span class="prompt">C:\Users\Miguel&gt;</span>
+                <span class="command" data-text="skills --list">skills --list</span>
+              </div>
+              <div class="terminal-line output" id="skillsOutput"></div>
+              <div class="terminal-line">
+                <span class="prompt">C:\Users\Miguel&gt;</span>
+                <span class="command" data-text="status --current">status --current</span>
+              </div>
+              <div class="terminal-line output">Sistema online... <span class="blink">_</span></div>
+              <div class="terminal-line">
+                <span class="prompt">C:\Users\Miguel&gt;</span>
+                <span class="command cursor" data-text=" "> </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="file-folders">
+            <div class="folder" data-tooltip="Projetos Concluídos">
+              <i class="fas fa-folder"></i>
+              <span>PROJETOS</span>
+              <span class="folder-count">4</span>
+            </div>
+            <div class="folder" data-tooltip="Tecnologias Dominadas">
+              <i class="fas fa-folder"></i>
+              <span>TECH STACK</span>
+              <span class="folder-count">8+</span>
+            </div>
+            <div class="folder" data-tooltip="Anos de Estudo">
+              <i class="fas fa-folder"></i>
+              <span>EXPERIÊNCIA</span>
+              <span class="folder-count">2+</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="projects-section reveal-section">
+      <div class="section-header">
+        <div class="section-divider">
+          <span></span>
+          <span class="divider-text">MEUS PROJETOS</span>
+          <span></span>
+        </div>
+        <h2 class="section-title glitch-text" data-text="MEUS PROJETOS">MEUS PROJETOS</h2>
+        <p class="section-subtitle">Projetos que desenvolvi durante meus estudos</p>
+      </div>
+
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">TODOS</button>
+        <button class="filter-btn" data-filter="web">WEB</button>
+        <button class="filter-btn" data-filter="api">API</button>
+        <button class="filter-btn" data-filter="php">PHP</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Projects will be populated by JS -->
+      </div>
+    </section>
+
+    <section id="contato" class="contact-section reveal-section">
+      <div class="section-header">
+        <div class="section-divider">
+          <span></span>
+          <span class="divider-text">ENTRE EM CONTATO</span>
+          <span></span>
+        </div>
+        <h2 class="section-title glitch-text" data-text="VAMOS CONVERSAR?">VAMOS CONVERSAR?</h2>
+        <p class="section-subtitle">Mande uma mensagem, vou adorar responder</p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="radio-device">
+            <div class="radio-header">
+              <div class="radio-antenna"></div>
+              <div class="radio-frequency">
+                <span>FREQ:</span>
+                <span class="freq-value">146.520 MHz</span>
+              </div>
+            </div>
+            <div class="radio-body">
+              <div class="radio-display" id="radioDisplay">
+                <div class="display-line">AGUARDANDO SINAL...</div>
+                <div class="display-line blink">_</div>
+              </div>
+              <div class="radio-knobs">
+                <div class="knob">
+                  <span class="knob-label">VOLUME</span>
+                  <div class="knob-control"></div>
+                </div>
+                <div class="knob">
+                  <span class="knob-label">SINTONIA</span>
+                  <div class="knob-control"></div>
+                </div>
+              </div>
+              <div class="radio-speaker">
+                <i class="fas fa-wave-square"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <strong>EMAIL</strong>
+                <a href="mailto:miguelsgomess13@gmail.com">miguelsgomess13@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <strong>LOCALIZAÇÃO</strong>
+                <span>Americana, SP, Brasil</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <div>
+                <strong>STACK PRINCIPAL</strong>
+                <span>HTML, CSS, JS, PHP, MySQL</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div>
+                <strong>DISPONIBILIDADE</strong>
+                <span>Freelance / Estágio / Jr.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-header">
+            <span class="form-title">TRANSMITIR MENSAGEM</span>
+            <div class="form-status" id="formStatus"></div>
+          </div>
+          <div class="form-group">
+            <label for="name">IDENTIFICAÇÃO</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome/código" required>
+            <span class="focus-border"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">FREQUÊNCIA DE CONTATO</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            <span class="focus-border"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">MENSAGEM CRIPTOGRAFADA</label>
+            <textarea id="message" name="message" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+            <span class="focus-border"></span>
+          </div>
+          <button type="submit" class="btn btn-stranger btn-primary form-submit" id="submitBtn">
+            <span class="btn-text">TRANSMITIR</span>
+            <span class="btn-glitch" data-text="TRANSMITIR"></span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="footer-logo glitch-text" data-text="MIGUEL.DEV">MIGUEL.DEV</span>
+          <p>Desenvolvido por Miguel Gomes</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/miguelsgomess19" target="_blank" class="footer-link">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://linkedin.com/in/miguelsgomess19" target="_blank" class="footer-link">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="mailto:miguelsgomess13@gmail.com" class="footer-link">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+          </a>
+        </div>
+        <div class="footer-copy">
+          <p>&copy; 2026 Miguel Gomes. Todos os direitos reservados.</p>
+          <div class="footer-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JS</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-lights" id="footerLights"></div>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="css/main.js"></script>
+</body>
+</html>
